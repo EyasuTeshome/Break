@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.panel {
+  @apply rounded-xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-black/20;
+}
+.panel-title {
+  @apply text-xs font-semibold uppercase tracking-wider text-slate-400;
+}
+.input {
+  @apply w-full rounded-md border border-slate-700 bg-slate-950 px-2.5 py-1.5 text-sm text-slate-100 outline-none focus:border-amber-500;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
