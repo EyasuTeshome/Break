@@ -133,6 +133,8 @@ To add another source, subclass `MarketDataProvider` in `app/data/`, implement `
 
 To create a synthetic CSV for trying the CSV path: `python -m scripts.make_sample_csv --timeframe 15m`.
 
+**Real recent history (no API key):** `python -m scripts.fetch_yahoo_gold --range 1mo --interval 15m` downloads COMEX gold futures (GC=F) candles from Yahoo Finance into `data/`. Set `CSV_PATH=data/gold_1mo_15m.csv` and `DATA_PROVIDER=csv` to analyse or backtest them. GC=F is a futures contract, so it trades a few dollars away from spot XAU/USD and shifts when the contract rolls. Yahoo keeps 15m data for about 60 days and 1h data for about 2 years.
+
 ---
 
 ## 4. How the engine decides
